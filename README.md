@@ -27,3 +27,9 @@
 - 官方網站：https://straykids.jype.com/
 - YouTube Official：https://www.youtube.com/@StrayKids
 - Instagram Official：https://www.instagram.com/realstraykids/
+
+## 官方成員照片
+八位成員個人照取自 JYP Entertainment 官方 Stray Kids Profile：
+https://straykids.jype.com/profile
+
+照片由官方網站提供，網站保留圖片來源說明；圖片權利屬 JYP Entertainment / 各權利人。
