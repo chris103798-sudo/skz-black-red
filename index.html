@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>STRAY KIDS | BLACK RED</title>
+<style>
+:root{--bg:#080808;--panel:#111;--gold:#e32636;--gold2:#ffb4bb;--muted:#aaa;--line:rgba(227,38,54,.30)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f3e9;font-family:Arial,"Noto Sans TC",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+header{position:fixed;z-index:10;inset:0 0 auto;background:rgba(8,8,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:3px;color:var(--gold);font-size:18px}.navlinks{display:flex;gap:25px;font-size:13px;color:#ddd}.navlinks a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 12px}
+.hero{min-height:760px;display:grid;align-items:center;position:relative;overflow:hidden;padding:120px 0 80px;background:radial-gradient(ellipse at 75% 42%,rgba(190,20,42,.24),transparent 35%),linear-gradient(120deg,#080808 25%,#16090c 100%)}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(227,38,54,.18);border-radius:50%;right:-100px;top:120px;box-shadow:0 0 0 35px rgba(227,38,54,.035),0 0 0 75px rgba(227,38,54,.025)}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 80px,rgba(255,255,255,.018) 81px 82px);pointer-events:none}
+.kicker{color:var(--gold);letter-spacing:5px;font-size:12px}.hero h1{font-size:clamp(58px,10vw,118px);line-height:.95;letter-spacing:-4px;margin:20px 0;color:#f6f0df}.hero h1 span{color:var(--gold)}.hero p{max-width:570px;color:#c6c0b2;font-size:17px}.actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 22px;border:1px solid var(--gold);color:var(--gold);letter-spacing:1px;font-size:12px;transition:.2s}.btn.primary{background:var(--gold);color:#080808;font-weight:bold}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 25px #000}
+.hero-mark{position:absolute;right:9%;bottom:12%;font-size:clamp(80px,17vw,210px);font-weight:900;line-height:1;color:rgba(227,38,54,.10);letter-spacing:-12px}
+section{padding:100px 0;border-top:1px solid rgba(227,38,54,.14)}.eyebrow{font-size:11px;letter-spacing:4px;color:var(--gold)}h2{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:10px 0 18px}.lead{color:#b9b4a8;max-width:700px}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.quote{border-left:2px solid var(--gold);padding:20px 25px;background:linear-gradient(90deg,rgba(227,38,54,.10),transparent);font-size:20px;color:var(--gold2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.stat{border:1px solid var(--line);padding:18px}.stat b{display:block;color:var(--gold);font-size:27px}.stat small{color:#aaa}
+.members{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:35px}.member{min-height:205px;border:1px solid var(--line);padding:20px;position:relative;overflow:hidden;background:linear-gradient(145deg,#1a1012,#0b0b0b);transition:.25s}.member:hover{transform:translateY(-5px);border-color:var(--gold)}.member .num{font-size:11px;color:var(--gold);letter-spacing:2px}.member h3{font-size:22px;margin:35px 0 3px}.member p{margin:0;color:#aaa;font-size:13px}.member:after{content:attr(data-initial);position:absolute;right:12px;top:35px;font-size:76px;font-weight:900;color:rgba(227,38,54,.09)}
+.music-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}.album{border:1px solid var(--line);padding:23px;background:linear-gradient(145deg,#1b0d10,#0e0e0e)}.album .year{color:var(--gold);font-size:12px;letter-spacing:2px}.album h3{font-size:22px;margin:12px 0 5px}.album p{color:#aaa;font-size:13px;margin:0}
+.timeline{margin-top:35px;border-left:1px solid var(--gold);padding-left:28px}.moment{position:relative;padding:0 0 27px}.moment:before{content:"";position:absolute;width:9px;height:9px;background:var(--gold);border-radius:50%;left:-33px;top:8px}.moment b{color:var(--gold);letter-spacing:2px}.moment p{margin:4px 0;color:#bbb}
+.stay{background:radial-gradient(ellipse at center,rgba(227,38,54,.14),transparent 65%);text-align:center}.stay h2{color:var(--gold2)}.stay p{max-width:650px;margin:0 auto 25px;color:#c1bbaf}
+footer{padding:35px 0;border-top:1px solid var(--line);color:#888;font-size:12px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:var(--gold)}
+@media(max-width:760px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0b0b0b;padding:20px 5%;flex-direction:column;gap:15px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:680px}.about-grid{grid-template-columns:1fr;gap:25px}.members{grid-template-columns:repeat(2,1fr)}.music-grid{grid-template-columns:1fr}.hero-mark{right:4%;bottom:7%}.stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:420px){.members{grid-template-columns:1fr 1fr}.member{padding:15px;min-height:180px}.member h3{font-size:18px}.stats{gap:6px}.stat{padding:12px 8px}.stat b{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">SKZ ✦ BLACK RED</a><button class="menu" id="menu" aria-label="開啟選單">MENU</button><nav class="navlinks" id="navlinks"><a href="#about">ABOUT</a><a href="#members">MEMBERS</a><a href="#music">MUSIC</a><a href="#history">HISTORY</a><a href="#stay">STAY</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap" style="position:relative;z-index:1"><div class="kicker">JYP ENTERTAINMENT · 8 MEMBERS</div><h1>STRAY<br><span>KIDS.</span></h1><p>不被定義，不被限制。以獨特的音樂風格、強烈舞台魅力與真實創作能量，走出屬於自己的道路。</p><div class="actions"><a class="btn primary" href="#members">MEET THE MEMBERS</a><a class="btn" href="#music">DISCOVER THE MUSIC</a></div></div><div class="hero-mark">SKZ</div></section>
+<section id="about"><div class="wrap about-grid"><div><div class="eyebrow">01 / THE STORY</div><h2>WHO ARE<br>STRAY KIDS?</h2><p class="lead">Stray Kids（스트레이 키즈）是由 JYP Entertainment 推出的韓國男子團體。團名中的「Stray」象徵打破既有框架、尋找自己的方向。團體以參與歌曲創作與製作聞名，展現鮮明且多元的音樂個性。</p><div class="stats"><div class="stat"><b>8</b><small>MEMBERS</small></div><div class="stat"><b>2018</b><small>DEBUT YEAR</small></div><div class="stat"><b>STAY</b><small>FANDOM</small></div></div></div><div class="quote">“Stray Kids everywhere all around the world, you make Stray Kids stay.”<br><small style="display:block;margin-top:12px;color:#aaa">— STRAY KIDS & STAY</small></div></div></section>
+<section id="members"><div class="wrap"><div class="eyebrow">02 / THE MEMBERS</div><h2>MEET THE 8</h2><p class="lead">八位成員，八種色彩，組成獨一無二的 Stray Kids。</p><div class="members">
+<article class="member" data-initial="BC"><span class="num">01 / LEADER</span><h3>BANG CHAN</h3><p>방찬 · 1997.10.03</p></article>
+<article class="member" data-initial="LK"><span class="num">02 / MEMBER</span><h3>LEE KNOW</h3><p>리노 · 1998.10.25</p></article>
+<article class="member" data-initial="CB"><span class="num">03 / MEMBER</span><h3>CHANGBIN</h3><p>창빈 · 1999.08.11</p></article>
+<article class="member" data-initial="HJ"><span class="num">04 / MEMBER</span><h3>HYUNJIN</h3><p>현진 · 2000.03.20</p></article>
+<article class="member" data-initial="HN"><span class="num">05 / MEMBER</span><h3>HAN</h3><p>한 · 2000.09.14</p></article>
+<article class="member" data-initial="FX"><span class="num">06 / MEMBER</span><h3>FELIX</h3><p>필릭스 · 2000.09.15</p></article>
+<article class="member" data-initial="SM"><span class="num">07 / MEMBER</span><h3>SEUNGMIN</h3><p>승민 · 2000.09.22</p></article>
+<article class="member" data-initial="IN"><span class="num">08 / MAKNAE</span><h3>I.N</h3><p>아이엔 · 2001.02.08</p></article>
+</div></div></section>
+<section id="music"><div class="wrap"><div class="eyebrow">03 / DISCOGRAPHY</div><h2>MUSIC THAT MOVES</h2><p class="lead">從強烈節奏到細膩情感，透過音樂探索 Stray Kids 的不同面貌。以下列出部分作品，完整資訊請見官方唱片目錄。</p><div class="music-grid">
+<article class="album"><div class="year">2025</div><h3>DO IT</h3><p>SKZ IT TAPE · 雙主打作品企劃</p></article>
+<article class="album"><div class="year">2025</div><h3>KARMA</h3><p>正規專輯 · 展現團體能量與音樂風格</p></article>
+<article class="album"><div class="year">2024</div><h3>合 (HOP)</h3><p>SKZHOP HIPTAPE · 融合多元音樂元素</p></article>
+<article class="album"><div class="year">2024</div><h3>ATE</h3><p>迷你專輯 · 收錄主打曲 Chk Chk Boom</p></article>
+<article class="album"><div class="year">2023</div><h3>★★★★★ (5-STAR)</h3><p>正規專輯 · 標誌性的團體作品</p></article>
+<article class="album"><div class="year">2022</div><h3>MAXIDENT</h3><p>迷你專輯 · 收錄主打曲 CASE 143</p></article>
+</div><div class="actions"><a class="btn" href="https://straykids.jype.com/discography" target="_blank" rel="noopener">OFFICIAL DISCOGRAPHY ↗</a></div></div></section>
+<section id="history"><div class="wrap"><div class="eyebrow">04 / THE JOURNEY</div><h2>FROM DEBUT TO NOW</h2><div class="timeline">
+<div class="moment"><b>2018.03</b><p>以迷你專輯《I am NOT》正式出道。</p></div>
+<div class="moment"><b>2020</b><p>持續拓展音樂風格，推出《GO生》等作品。</p></div>
+<div class="moment"><b>2022</b><p>以《ODDINARY》與《MAXIDENT》等作品拓展全球影響力。</p></div>
+<div class="moment"><b>2023</b><p>推出正規專輯《★★★★★ (5-STAR)》與《樂-STAR》。</p></div>
+<div class="moment"><b>2024</b><p>推出《ATE》、《GIANT》及《合 (HOP)》等作品。</p></div>
+<div class="moment"><b>2025</b><p>推出《KARMA》與《DO IT》，持續帶來全新音樂。</p></div>
+</div></div></section>
+<section class="stay" id="stay"><div class="wrap"><div class="eyebrow">05 / FOR STAY</div><h2>YOU MAKE STRAY KIDS STAY.</h2><p>STAY 是 Stray Kids 與粉絲之間重要的名字。無論身在何處，讓音樂成為彼此連結的力量。</p><div class="actions" style="justify-content:center">
+<a class="btn primary" href="https://straykids.jype.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a>
+<a class="btn" href="https://www.youtube.com/@StrayKids" target="_blank" rel="noopener">YOUTUBE OFFICIAL ↗</a>
+<a class="btn" href="https://www.instagram.com/realstraykids/" target="_blank" rel="noopener">INSTAGRAM OFFICIAL ↗</a>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 STRAY KIDS FAN-MADE INTRODUCTION</span><span>本網站為非官方粉絲介紹頁，非 JYP Entertainment 官方網站。</span><span><a href="https://straykids.jype.com/" target="_blank" rel="noopener">OFFICIAL WEBSITE ↗</a></span></div></footer>
+<script>
+const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body></html>
